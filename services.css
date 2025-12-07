@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(120deg, #4F46E5, #7C3AED, #EC4899);
+    color: #E6EEF9;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(16, 22, 39, 0.45);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 22px;
+    z-index: 100;
+}
+
+header .logo {
+    color: #22D3EE;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+nav a {
+    color: #E5E7EB;
+    text-decoration: none;
+    margin-left: 14px;
+    padding: 8px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: rgba(99, 102, 241, 0.12);
+}
+
+.page-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.services-wrapper {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background: navy blue;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.service-header i {
+    font-size: 34px;
+    color: #22D3EE;
+}
+
+.service-header h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #fff;
+}
+
+.service-list {
+    padding: 0;
+    list-style: none;
+}
+
+.service-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    font-size: 15px;
+    color: #eee;
+}
+
+.service-list li:last-child {
+    border-bottom: none;
+}
+/* ==== الفوتر ==== */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: navy blue;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}

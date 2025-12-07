@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tech Care - Carpentry</title>
+  <link rel="stylesheet" href="allservices.css" />
+</head>
+<body>
+  <header>   <!-- الهيدر الرئيسي -->
+    <div class="logo">Tech Care</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="professionals.html">Professionals</a>
+      <a href="aboutus.html">about us</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <div class="container"> <!-- الخدمات يلي ع الجنب  -->
+    <aside aria-label="Carpentry services">
+      <h3>Carpentry Services</h3>
+      <div class="service-item active" data-id="1">Door Repair</div>
+      <div class="service-item" data-id="2">Kitchen Cabinets</div>
+      <div class="service-item" data-id="3">Wooden Ceiling</div>
+      <div class="service-item" data-id="4">Wood Decoration</div>
+      <div class="service-item" data-id="5">Furniture Fixing</div>
+    </aside>
+
+    <main>   <!-- عرض الفنيين -->
+      <h3>Available Technicians</h3>
+      <div class="tech-grid" id="techGrid"></div>
+    </main>
+  </div>
+
+  <!-- تاكيد الحجز -->
+  <div id="modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div>
+      <h3 id="modalTitle">Confirm Booking</h3>
+      <p id="techInfo"></p>
+
+      <form id="bookingForm">
+        <input type="hidden" name="technician_id" id="technician_id" />
+        <input type="hidden" name="service_id" id="service_id" />
+
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" required />
+
+        <label for="appointment_date">Preferred date</label>
+        <input type="date" id="appointment_date" name="appointment_date" required />
+
+        <label for="appointment_time">Preferred time</label>
+        <input type="time" id="appointment_time" name="appointment_time" required />
+
+        <label for="notes">Notes</label>
+        <textarea id="notes" name="notes" rows="3"></textarea>
+
+        <div>
+          <button type="button" id="cancelBtn">Cancel</button>
+          <button type="submit">Confirm Booking</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+<footer>
+    <p>© 2025 Tech Care. All rights reserved.</p>
+    <p><i class="bi bi-telephone-forward"></i> Contact us</p>
+  </footer>
+  
+  <script src="carpentry.js"></script>
+</body>
+</html>

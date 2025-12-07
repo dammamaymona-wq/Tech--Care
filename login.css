@@ -1,0 +1,68 @@
+.auth-body {
+    background: linear-gradient(120deg, #4F46E5, #7C3AED, #EC4899);
+    font-family: "Poppins", Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.auth-box {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+    backdrop-filter: blur(7px);
+    text-align: center;
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+
+}
+
+.input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 7px;
+    border: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #4F46E5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.note {
+    margin-top: 15px;
+}
+/* ==== الفوتر ==== */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: navy blue;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+/* فش خط عند الروابط تأكيد عدم ظهور خط عند hover أو focus أو active */
+.note a,
+.note a:hover,
+.note a:focus,
+.note a:active,
+.note a:visited {
+  text-decoration: none !important;
+  outline: none !important;
+}

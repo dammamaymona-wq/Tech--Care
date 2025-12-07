@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tech Care - Electrical Services</title>
+  <link rel="stylesheet" href="ele.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+</head>
+<body>
+<header>
+    <div class="logo">Tech Care</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="professionals.html">Professionals</a>
+      <a href="aboutus.html">about us</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <aside aria-label="Electrical services">
+      <h3>Electrical Services</h3>
+      <div class="service-item active" data-id="1">Wiring & Rewiring</div>
+      <div class="service-item" data-id="2">Lighting Installation</div>
+      <div class="service-item" data-id="3">Circuit Breaker Repair</div>
+      <div class="service-item" data-id="4">Outlet & Switch Repair</div>
+      <div class="service-item" data-id="5">Electrical Panel Upgrade</div>
+      <div class="service-item" data-id="6">Surge Protection</div>
+      <div class="service-item" data-id="7">Ceiling Fan Installation</div>
+      <div class="service-item" data-id="8">Generator Setup & Repair</div>
+      <div class="service-item" data-id="9">Home Electrical Inspection</div>
+      <div class="service-item" data-id="10">Emergency Electrical Services</div>
+    </aside>
+
+    <main>
+      <h3>Available Technicians</h3>
+      <div class="tech-grid" id="techGrid">
+        <!-- مكان عرض الفنيين -->
+      </div>
+    </main>
+  </div>
+
+  <!-- الحجز -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal" role="document" aria-labelledby="modalTitle">
+      <h3 id="modalTitle">Confirm Booking</h3>
+      <div id="modalTechInfo" style="margin-bottom: 8px;"></div>
+      <form id="confirmForm">
+        <input type="hidden" name="technician_id" id="technician_id" />
+        <input type="hidden" name="service_id" id="service_id" />
+        <label>Full name</label>
+        <input name="name" required />
+        <label>Phone</label>
+        <input name="phone" required />
+        <label>Preferred date</label>
+        <input type="date" name="appointment_date" required />
+        <label>Preferred time</label>
+        <input type="time" name="appointment_time" required />
+        <label>Notes</label>
+        <textarea name="notes" rows="3"></textarea>
+        <div class="actions">
+          <button type="button" class="btn-cancel" id="cancelBtn">Cancel</button>
+          <button type="submit" class="btn-submit">Confirm Booking</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  
+  <footer>
+    <p>© 2025 Tech Care. All rights reserved.</p>
+    <p><i class="bi bi-telephone-forward"></i> Contact us</p>
+  </footer>
+
+    <script src="ele.js"></script>
+
+</body>
+</html>

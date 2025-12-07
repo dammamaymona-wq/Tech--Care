@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tech Care - Cooling & AC Services</title>
+  <link rel="stylesheet" href="cooling.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+</head>
+<body>
+<header>
+  <div class="logo">Tech Care</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="professionals.html">Professionals</a>
+    <a href="aboutus.html">about us</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<div class="container">
+  <aside aria-label="Cooling & AC services">
+    <h3>Cooling & AC Services</h3>
+    <div class="service-item active" data-id="1">AC Installation</div>
+    <div class="service-item" data-id="2">AC Repair</div>
+    <div class="service-item" data-id="3">Regular Maintenance</div>
+    <div class="service-item" data-id="4">Refrigerant Refill</div>
+    <div class="service-item" data-id="5">Duct Cleaning</div>
+    <div class="service-item" data-id="6">Thermostat Calibration</div>
+    <div class="service-item" data-id="7">Cooling System Troubleshooting</div>
+  </aside>
+
+  <main>
+    <h3>Available Technicians</h3>
+    <div class="tech-grid" id="techGrid">
+      <!-- مكان عرض الفنيين -->
+    </div>
+  </main>
+</div>
+
+<!-- مودال الحجز -->
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal" role="document" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">Confirm Booking</h3>
+    <div id="modalTechInfo" style="margin-bottom: 8px;"></div>
+    <form id="confirmForm">
+      <input type="hidden" name="technician_id" id="technician_id" />
+      <input type="hidden" name="service_id" id="service_id" />
+      <label>Full name</label>
+      <input name="name" required />
+      <label>Phone</label>
+      <input name="phone" required />
+      <label>Preferred date</label>
+      <input type="date" name="appointment_date" required />
+      <label>Preferred time</label>
+      <input type="time" name="appointment_time" required />
+      <label>Notes</label>
+      <textarea name="notes" rows="3"></textarea>
+      <div class="actions">
+        <button type="button" class="btn-cancel" id="cancelBtn">Cancel</button>
+        <button type="submit" class="btn-submit">Confirm Booking</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<footer>
+    <p>© 2025 Tech Care. All rights reserved.</p>
+    <p><i class="bi bi-telephone-forward"></i> Contact us</p>
+  </footer>
+
+<script src="cooling.js"></script>
+</body>
+</html>

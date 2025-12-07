@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tech Care - Construction</title>
+  <link rel="stylesheet" href="allservices.css" />
+</head>
+<body>
+
+  <!-- الهيدر اللي فوق -->
+  <header>
+    <div class="logo">Tech Care</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="professionals.html">Professionals</a>
+      <a href="aboutus.html">about us</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <!-- القسم الرئيسي -->
+  <div class="container">
+    <!-- قائمة الخدمات -->
+    <aside aria-label="Construction services">
+      <h3>Construction Services</h3>
+      <div class="service-item active" data-id="1">Concrete Casting</div>
+      <div class="service-item" data-id="2">Wall Building</div>
+      <div class="service-item" data-id="3">Renovation</div>
+      <div class="service-item" data-id="4">Plastering</div>
+      <div class="service-item" data-id="5">Exterior Painting</div>
+    </aside>
+
+    <!-- عرض الفنيين -->
+    <main>
+      <h3>Available Technicians</h3>
+      <div id="techList" class="tech-grid"></div> <!--يمسك العنصر -->
+    </main>
+  </div>
+
+  <!--  تأكيد الحجز -->
+  <div class="modal-backdrop" aria-hidden="true">
+  <div class="modal">
+    <h3>Confirm Booking</h3>
+    <p id="techInfo"></p>
+
+    <form id="bookingForm">
+      <input type="hidden" name="technician_id" id="technician_id" />
+      <input type="hidden" name="service_id" id="service_id" />
+
+      <label>Full name</label>
+      <input type="text" name="name" required />
+
+      <label>Phone</label>
+      <input type="tel" name="phone" required />
+
+      <label>Preferred date</label>
+      <input type="date" name="appointment_date" required />
+
+      <label>Preferred time</label>
+      <input type="time" name="appointment_time" required />
+
+      <label>Notes</label>
+      <textarea name="notes" rows="3"></textarea>
+
+      <div class="actions">
+        <button type="button" class="btn-cancel" id="cancelBtn">Cancel</button>
+        <button type="submit" class="btn-submit">Confirm Booking</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+ <footer>
+    <p>© 2025 Tech Care. All rights reserved.</p>
+    <p><i class="bi bi-telephone-forward"></i> Contact us</p>
+  </footer>
+
+  <script src="building.js"></script>
+
+</body>
+</html>

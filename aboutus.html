@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us - Tech Care</title>
+  <link rel="stylesheet" href="allservices.css" />
+</head>
+<style> 
+
+  /* about.css */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: navy blue;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(120deg, #4F46E5, #7C3AED, #EC4899);
+  color: #fff;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 8px rgba(124, 58, 237, 0.3);
+  font-weight: 600;
+}
+
+header .logo {
+  font-size: 1.9rem;
+  letter-spacing: 2px; /*المسافة بين حروف النص */ 
+}
+
+nav a {
+  color: #e0e7ff;
+  margin-left: 25px;
+  font-weight: 500;
+  font-size: 1rem;
+  padding-bottom: 4px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+nav a.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  border-radius: 3px;
+}
+
+.about-wrapper {
+  max-width: 900px;
+  margin: 60px auto 100px auto;
+  padding: 0 20px;
+}
+
+.about-section {
+  margin-bottom: 35px;
+}
+
+.about-section h1 {
+  font-size: 2.7rem;
+  color: #f8f7fd;
+  margin-bottom: 20px;
+}
+
+.about-section h2 {
+  font-size: 1.8rem;
+  color: #f8f7fd;
+  margin-bottom: 16px;
+}
+
+.about-section p {
+  font-size: 1.15rem;
+  color: #f8f7fd;
+  line-height: 1.7;
+}
+
+.vision {
+  background: navy blue;
+  border-left: 6px solid #7C3AED;
+  padding: 22px 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.15);
+  font-style: italic;
+  color: #4b4b8a;
+}
+
+/* Footer */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: navy blue;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav {
+    margin-top: 12px;
+  }
+  nav a {
+    margin-left: 0;
+    margin-right: 18px;
+  }
+  .about-wrapper {
+    margin: 40px 15px 70px 15px;
+  }
+  .about-section h1 {
+    font-size: 2rem;
+  }
+  .about-section h2 {
+    font-size: 1.4rem;
+  }
+}
+
+</style>
+<body>
+
+  <header>
+    <div class="logo">Tech Care</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="professionals.html">Professionals</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="about-wrapper">
+    <section class="about-section">
+      <h1>عن Tech Care</h1>
+      <p>
+        Tech Care هو مشروع رائد في مجال البناء والصيانة، يهدف لتوفير خدمات متميزة من خلال فريق من الفنيين المهرة.
+        نلتزم بالجودة والدقة والسرعة في تنفيذ الأعمال، مع تقديم تجربة حجز سهلة ومريحة للعملاء.
+      </p>
+    </section>
+
+    <section class="about-section">
+      <h2>مهمتنا</h2>
+      <p>
+        ربط العملاء بأفضل الفنيين المتخصصين، وتوفير منصة تفاعلية سهلة الاستخدام تضمن سرعة التواصل وحجز المواعيد.
+      </p>
+    </section>
+
+    <section class="about-section vision">
+      <h2>رؤيتنا المستقبلية</h2>
+      <p>
+        التوسع في تقديم خدمات متعددة تشمل قطاعات تقنية وخدمية أخرى، مع اعتماد حلول ذكية تعتمد على التكنولوجيا والذكاء الاصطناعي،
+        لضمان رضا العملاء وتحقيق أفضل النتائج.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Tech Care. All rights reserved.</p>
+    <p><i class="bi bi-telephone-forward"></i> Contact us</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8" />
+    <title>تسجيل المهني - Tech Care</title>
+    <link rel="stylesheet" href="login.css" />
+</head>
+<body class="auth-body">
+
+<div class="auth-box">
+    <h2>تسجيل المهني</h2>
+
+    <form id="techRegisterForm">
+        <input id="tname" type="text" class="input" placeholder="الاسم الكامل" required />
+        <input id="tphone" type="text" class="input" placeholder="رقم الهاتف" required />
+        <select id="tspecial" class="input" required>
+            <option value="" disabled selected>اختيار التخصص</option>
+            <option>نجارة</option>
+            <option>سباكة</option>
+            <option>كهرباء</option>
+            <option>حدادة</option>
+            <option>خدمات طبية</option>
+        </select>
+        <input id="tusername" type="text" class="input" placeholder="اسم المستخدم" required />
+        <input id="tpassword" type="password" class="input" placeholder="كلمة المرور" required />
+
+        <button type="submit" class="btn">إنشاء حساب</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2025 Tech Care. All rights reserved.</p>
+    <p><i class="bi bi-telephone-forward"></i> Contact us</p>
+</footer>
+
+<script>
+  const techRegisterForm = document.getElementById('techRegisterForm');
+
+  techRegisterForm.addEventListener('submit', function(event) {
+    event.preventDefault(); // منع الإرسال الحقيقي
+
+    alert('تم التسجيل بنجاح!');
+
+    window.location.href = 'services.html';
+  });
+</script>
+
+</body>
+</html>

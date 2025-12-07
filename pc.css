@@ -1,0 +1,352 @@
+/*  هدول لصفحة الخدمات */ 
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+.page-title {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 36px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.services-wrapper {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background: rgba(171, 101, 101, 0.912);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(27, 26, 26, 0.97);
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.service-header i {
+    font-size: 32px;
+    color: #4a6cf7;
+}
+
+.service-header h2 {
+    font-size: 20px;
+    color: #181717;
+    margin: 0;
+}
+
+.service-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.service-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 15px;
+    color: #111010;
+    transition: padding-left 0.2s;
+}
+
+.service-list li:last-child {
+    border-bottom: none;
+}
+
+.service-list li:hover {
+    padding-left: 8px;
+    color: #4a6cf7;
+}
+
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #4F46E5, #7C3AED, #EC4899);
+      color: #E6EEF9;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(16, 22, 39, 0.45);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 22px;
+      z-index: 100;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #22D3EE;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    nav a {
+      color: #E5E7EB;
+      text-decoration: none;
+      margin-left: 14px;
+      padding: 8px;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: rgba(99, 102, 241, 0.12);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 28px auto;
+      padding: 0 16px;
+      display: flex;
+      gap: 28px;
+      align-items: flex-start;
+    }
+
+    /* الشريط الجانبي */
+    aside {
+      width: 280px;
+      background: rgba(255,255,255,0.03);
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(2, 6, 23, 0.2);
+      position: sticky;
+      top: 100px;
+      height: fit-content;
+    }
+
+    aside h3 {
+      margin-bottom: 12px;
+      color: #E6EEF9;
+    }
+
+    .service-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(16, 22, 39, 0.6);
+      margin-bottom: 10px;
+      padding: 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      color: inherit;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .service-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px rgba(2, 6, 23, 0.25);
+    }
+
+    .active {
+      outline: 2px solid rgba(99, 102, 241, 0.35);
+      background: rgba(99, 102, 241, 0.08);
+    }
+
+    /* المنطقة الرئيسية */
+    main {
+      flex: 1;
+    }
+
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .tech-card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(2, 6, 23, 0.18);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .tech-head {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .tech-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      background: #071023;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: #22D3EE;
+      font-weight: 700;
+    }
+
+    .tech-name {
+      font-weight: 700;
+      color: #E6EEF9;
+    }
+
+    .tech-job {
+      color: #D1D5DB;
+      font-size: 13px;
+    }
+
+    .availability {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .slot {
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.03);
+      color: #D1D5DB;
+      font-size: 13px;
+    }
+
+    .slot.free {
+      background: linear-gradient(90deg, rgba(34, 211, 238, 0.12), rgba(99, 102, 241, 0.08));
+      color: #E6EEF9;
+      font-weight: 600;
+    }
+
+    .tech-actions {
+      margin-top: auto;
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+
+    button {
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .btn-confirm {
+      background: linear-gradient(135deg, #22D3EE, #6366F1);
+      color: #071023;
+    }
+
+    .btn-details {
+      background: transparent;
+      color: #D1D5DB;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    /* الحجز */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+    }
+
+    .modal {
+      background: #0b1220;
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 12px 40px rgba(2, 6, 23, 0.6);
+      color: #E6EEF9;
+      max-width: 560px;
+      width: 90%;
+    }
+
+    .modal h3 {
+      margin-top: 0;
+    }
+
+    .modal form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .modal label {
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .modal input,
+    .modal textarea {
+      padding: 8px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .modal .actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .btn-cancel {
+      background: transparent;
+      color: #D1D5DB;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    .btn-submit {
+      background: linear-gradient(135deg, #10B981, #06B6D4);
+      color: #071023;
+      border: none;
+    }
+
+    /* استجابة بسيطة */
+    @media (max-width: 1100px) {
+      .container {
+        flex-direction: column;
+      }
+      aside {
+        width: 100%;
+        margin-bottom: 16px;
+        position: relative;
+        top: auto;
+      }
+    }
+    /* ==== الفوتر ==== */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: navy blue;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}

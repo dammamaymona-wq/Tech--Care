@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8" />
+    <title>تسجيل الدخول - Tech Care</title>
+    <link rel="stylesheet" href="login.css" />
+</head>
+<body class="auth-body">
+
+<div class="auth-box">
+    <h2>تسجيل الدخول</h2>
+
+    <form id="loginForm">
+        <input type="text" placeholder="اسم المستخدم" class="input" required />
+        <input type="password" placeholder="كلمة المرور" class="input" required />
+
+        <button type="submit" class="btn">تسجيل الدخول</button>
+    </form>
+
+    <p class="note">
+        ما عندك حساب؟ 
+        <a href="choose.html">إنشاء حساب جديد</a>
+    </p>
+</div>
+
+<footer>
+    <p>© 2025 Tech Care. All rights reserved.</p>
+    <p><i class="bi bi-telephone-forward"></i> Contact us</p>
+</footer>
+
+<script>
+  const loginForm = document.getElementById('loginForm');
+
+  loginForm.addEventListener('submit', function(event) {
+    event.preventDefault(); // منع الإرسال الحقيقي (reload)
+
+    alert('تم الدخول');
+
+    // توجيه المستخدم لصفحة الرئيسية بعد الإشعار
+    window.location.href = 'index.html';
+  });
+</script>
+
+</body>
+</html>
